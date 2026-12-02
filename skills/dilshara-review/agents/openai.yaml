@@ -1,0 +1,6 @@
+interface:
+  display_name: "Dilshara Review"
+  short_description: "Master runner for founder-style internal reviews"
+  default_prompt: "Use $dilshara-review for this internal review."
+policy:
+  allow_implicit_invocation: true

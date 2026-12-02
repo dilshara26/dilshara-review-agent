@@ -1,0 +1,6 @@
+interface:
+  display_name: "Dilshara Review Voice"
+  short_description: "Write in the selected founder communication mode"
+  default_prompt: "Use $dilshara-review-voice for this internal review."
+policy:
+  allow_implicit_invocation: false

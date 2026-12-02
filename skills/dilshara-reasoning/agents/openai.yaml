@@ -1,0 +1,6 @@
+interface:
+  display_name: "Dilshara Reasoning"
+  short_description: "Make clear decisions grounded in the evidence"
+  default_prompt: "Use $dilshara-reasoning for this internal review."
+policy:
+  allow_implicit_invocation: false

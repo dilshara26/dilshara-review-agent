@@ -1,0 +1,6 @@
+interface:
+  display_name: "Dilshara Calibration"
+  short_description: "Check emotional fit and actionable review quality"
+  default_prompt: "Use $dilshara-calibration for this internal review."
+policy:
+  allow_implicit_invocation: false
