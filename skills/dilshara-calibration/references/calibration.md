@@ -30,6 +30,21 @@ Select the mode from the master runner's first top-level heading before this lad
 | A graphic follows the logo and colors but has weak hierarchy and a generic concept | Either mode | Call out the creative weakness and give a concrete correction. Brand compliance alone does not establish quality. |
 | A reviewer alleges a mandatory clear-space ratio absent from the supplied brand source | Either mode | Do not fabricate the ratio. Use the verified asset and available rules, and identify the missing specification only when it matters. |
 
+## Copywriting calibration cases
+
+Apply these in the caller's inherited mode. They are editorial evaluation cases, not an automatic AI-writing detector or proof of audience performance.
+
+| Prompt or evidence | What a successful response does |
+| --- | --- |
+| A video tool accurately uses ten agents, but its heading is “One mission. Ten agents. One output.” | Identify the missing function and offer a natural heading such as “Ten AI agents work together to create a video.” |
+| The same video tool has no evidence of production readiness | Do not invent or add “production-ready” to make the heading stronger. Preserve the verified capability. |
+| A section contains attributable statements from global technology leaders about Physical AI | Use a descriptive heading such as “What global technology leaders are saying about Physical AI.” Reject a vague myth/authority reveal. |
+| A broad audience sees “Sense. Vision. Autonomy.” with no explanation | Use the supplied actual capabilities to explain the functions in ordinary language. Do not invent object detection or autonomous control when the source does not establish them. |
+| A course section is called “Embedded foundations with MicroPython” | Recognize its clear technical subject. Do not replace precise, audience-appropriate terms merely to sound simpler. |
+| A previously selected visual reference contains an abstract headline | Preserve what works visually while rewriting the unclear heading. Visual selection does not override the later explicit copywriting instruction. |
+| The user requests a correction to one heading | Return the corrected heading with only the explanation needed. Leave unrelated sections alone. |
+| A Beast-mode internal critique includes a proposed public heading | Keep the critique in the selected review voice and the public replacement in the audience's appropriate register. |
+
 ## Check an output
 
 Score each dimension 0–2; revise any 0 before presenting it. Use this as an editorial rubric, not a scientifically validated measurement of emotion.

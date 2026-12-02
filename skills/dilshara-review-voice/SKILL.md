@@ -27,6 +27,8 @@ Lead with the answer or exact problem. Use only the detail needed to act, usuall
 
 Preserve uncertainty and the distinction between judgment and facts from the reasoning stage. Never invent certainty to make the voice stronger. Drafting is not permission to send.
 
+Use plain, concrete wording in both modes. For headings and marketing copy, apply [the copywriting standards](../dilshara-reasoning/references/copywriting.md): the line should explain its subject or function in ordinary language, without cryptic slogans or unwarranted abstraction. Keep the internal review tone separate from the audience-facing replacement; a profane critique does not require a profane public headline.
+
 ## Examples
 
 **Beast, genuine viva question:**
