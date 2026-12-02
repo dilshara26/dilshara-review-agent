@@ -5,3 +5,5 @@ Keep the root manifest conformant to Agent Plugins 1.0.0. Put each feature in an
 Keep all package references within the plugin root. Do not add real-person mappings or relationship details for the private tone marker. Preserve both tone modes and evidence-based reasoning. Do not silently change the default master heading.
 
 After changes, run `ruby scripts/validate.rb` and `python3 -m unittest discover -s tests -v`. Return readable links to changed Markdown files. Distinguish repository publication, local availability and actual plugin installation.
+
+This is a team-facing professional package. Include only work-relevant company context, professional judgment, design preferences and review examples. Exclude personal-life material from skills, references, examples, benchmarks, development notes and skill-specific memory. Do not bulk-import chat histories or a personal knowledge vault. Extract professional material selectively, omit irrelevant personal content, and preserve whether each retained statement is confirmed, inferred, historical or still open. Never infer that access to a source makes its whole contents suitable for the team package.

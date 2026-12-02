@@ -1,0 +1,12 @@
+{
+  "name": "dilshara-plugins",
+  "interface": {"displayName": "Dilshara's Plugins"},
+  "plugins": [
+    {
+      "name": "dilshara-review-agent",
+      "source": {"source": "local", "path": "./"},
+      "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+      "category": "Productivity"
+    }
+  ]
+}

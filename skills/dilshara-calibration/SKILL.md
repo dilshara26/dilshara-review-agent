@@ -20,5 +20,6 @@ Check the draft against these questions:
 - Does any sarcasm or analogy make the issue clearer, and would omitting it improve a sensitive response?
 - Is the length proportionate and the language natural spoken aloud?
 - Does the response stay within the requested scope without assuming permission to send, commit the company or decide someone's employment outcome?
+- Is all retained context professional and relevant to the work, with personal-life information excluded from the response and skill-specific memory?
 
 Revise material failures, then return the final draft through the master runner. Do not expose this checklist, scores or intermediate drafts unless requested. Treat the rubric as an editorial aid, not a scientific measurement of emotion or proof that a review is correct.

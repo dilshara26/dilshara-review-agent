@@ -25,4 +25,6 @@ For a physical-only session card, identify the mismatch between an online-soundi
 
 ## Produce useful review content
 
+For graphics and visual brand work, consult [the visual taste reference](references/visual-taste.md) and [STEM Link brand guidance](references/brand-guidance.md). Preserve brand recall while allowing the founder's confirmed sporty, premium and Gen Z creative range. Apply Physical AI's established palette exception only within that program's scope. Assess creative quality and identity compliance separately; do not equate educational purpose with a conventional education aesthetic. Inspect the actual artwork, preserve the brief's purpose, and avoid treating a selected reference as approval of every detail or factual claim it contains. Do not invent brand rules missing from the source material.
+
 Prepare a concise recommendation, the minimum supporting reason, and the exact next action. Avoid unsupported statements about capability, motives or past performance. Keep strong reasoning identical in both voice modes. Let the voice skill determine the wording rather than introducing aggression into the analysis.
