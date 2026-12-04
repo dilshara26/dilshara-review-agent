@@ -1,6 +1,6 @@
 # Dilshara Review Agent
 
-A portable Agent Plugins package for answering team questions and reviewing work in Dilshara's founder voice. The master runner composes four feature skills rather than loading one large persona prompt.
+A portable Agent Plugins package for answering team questions and reviewing work in Dilshara's founder voice. The master runner composes five focused feature skills and loads the video specialist only when relevant.
 
 ## Skills
 
@@ -9,6 +9,7 @@ A portable Agent Plugins package for answering team questions and reviewing work
 | [dilshara-review](skills/dilshara-review/SKILL.md) | Master runner: select the mode, reason, write, and check the response. |
 | [dilshara-tone](skills/dilshara-tone/SKILL.md) | Resolve the heading marker and calibrate emotional intensity. |
 | [dilshara-reasoning](skills/dilshara-reasoning/SKILL.md) | Find the decision, inspect evidence, and give a concrete recommendation. |
+| [dilshara-video-review](skills/dilshara-video-review/SKILL.md) | Review video angles, scripts and inspectable edits using approved bilingual sources, concrete mechanisms and technical judgment. |
 | [dilshara-review-voice](skills/dilshara-review-voice/SKILL.md) | Write concise, conversational feedback in the selected voice. |
 | [dilshara-calibration](skills/dilshara-calibration/SKILL.md) | Check factual grounding, emotional fit, brevity and usefulness. |
 
@@ -35,6 +36,8 @@ Install the complete plugin directory in an Agent Plugins-capable client, then i
 For supported Codex local marketplaces, add this repository with `codex plugin marketplace add dilshara26/dilshara-review-agent`, then install the plugin from that marketplace in the host. Adding a marketplace or cloning the repository alone does not install it. Private repository access requires your own GitHub authentication. Other clients may provide different installation flows.
 
 The package is skills-only. It requires no MCP server, API key, background process, hooks or external messaging permissions. Optional Python and Ruby utilities are development and configuration helpers; the written review workflow itself runs through the host agent.
+
+For video work, the package includes portable snapshots of the founder-approved scripts and [their selection boundaries](skills/dilshara-video-review/references/source-selection.md). AIE and UI/UX include only text that is both yellow-highlighted and blue. Physical AI uses the active Community 1–3 script tabs, excluding removed drafts and strikethrough cuts. Reference approval establishes creative taste, not measured ad performance or current verification of every historical claim. Personal-life context is excluded throughout.
 
 ## Validate
 

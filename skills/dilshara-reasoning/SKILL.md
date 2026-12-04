@@ -29,4 +29,6 @@ For graphics and visual brand work, consult [the visual taste reference](referen
 
 For headings, marketing wording and feature explanations, use [the confirmed copywriting standards](references/copywriting.md). Make the subject and actual function understandable in common speaking language. Replace cryptic slogans and unwarranted abstraction with a specific, accurate explanation. Distinguish visual approval from wording approval. Correct the requested copy without expanding a point edit into unrelated work.
 
+For Meta video scripts, hooks, shared bodies and inspectable edits, use [video review](../dilshara-video-review/SKILL.md) as the specialist extension. Preserve its exact selected-source boundaries, bold founder positioning and the distinction between technical correctness and unnecessary hedging. When the master already loaded it, continue with that review rather than running a second review.
+
 Prepare a concise recommendation, the minimum supporting reason, and the exact next action. Avoid unsupported statements about capability, motives or past performance. Keep strong reasoning identical in both voice modes. Let the voice skill determine the wording rather than introducing aggression into the analysis.

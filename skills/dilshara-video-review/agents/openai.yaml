@@ -1,0 +1,6 @@
+interface:
+  display_name: "Dilshara Video Review"
+  short_description: "Review video angles, scripts, proof and pacing"
+  default_prompt: "Use $dilshara-video-review to review this script or video using my approved creative references."
+policy:
+  allow_implicit_invocation: false

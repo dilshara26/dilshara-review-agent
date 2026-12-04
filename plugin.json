@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "dilshara-review-agent",
-  "version": "0.2.0",
-  "description": "A modular internal review agent in Dilshara's founder voice, with a master runner, heading-based tone selection, evidence-based reasoning and response calibration.",
+  "version": "0.3.0",
+  "description": "A modular internal review agent in Dilshara's founder voice, with calibrated tone, evidence-based reasoning, approved video-script references and actionable creative feedback.",
   "author": {"name": "Dilshara Hettiarachchi"},
   "repository": "https://github.com/dilshara26/dilshara-review-agent",
   "keywords": ["founder", "review", "communication", "voice", "team"],
@@ -11,7 +11,7 @@
       "interface": {
         "displayName": "Dilshara Review Agent",
         "shortDescription": "Founder judgment, voice and calibrated feedback",
-        "longDescription": "Answer team questions and review work through a master skill that composes tone, reasoning, voice and calibration skills. Use Codename=Warmth in the master heading for warm, respectful delivery.",
+        "longDescription": "Answer team questions and review graphics, copy, video scripts and inspectable edits through focused review skills. Use Codename=Warmth in the master heading for warm, respectful delivery.",
         "developerName": "Dilshara Hettiarachchi",
         "category": "Productivity",
         "defaultPrompt": ["Use the master runner to review this work and answer in my voice."]

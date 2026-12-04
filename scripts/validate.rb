@@ -43,7 +43,8 @@ end
 skills_root = inside_root(ROOT.join('skills'))
 require_check(skills_root.directory?, 'skills must be a directory')
 skills = skills_root.children.select { |dir| dir.directory? && dir.join('SKILL.md').file? }.sort
-require_check(skills.length == 5, 'expected the master runner and four feature skills')
+expected_skills = %w[dilshara-review dilshara-tone dilshara-reasoning dilshara-review-voice dilshara-calibration dilshara-video-review].sort
+require_check(skills.map { |dir| dir.basename.to_s }.sort == expected_skills, 'expected the master runner and five feature skills')
 skills.each do |dir|
   path = inside_root(dir.join('SKILL.md'))
   text = path.read
