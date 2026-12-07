@@ -1,6 +1,6 @@
 ---
 name: dilshara-reasoning
-description: "Reason through internal team questions and work reviews using Dilshara's supplied practical standards. Use for graphics, marketing copy and headline reviews, UX critiques, assessment design, engineering tradeoffs and operational clarifications that need a clear recommendation, relevant evidence and a concrete next step. Preserve the caller's selected tone mode."
+description: "Reason through internal team questions and work reviews using Dilshara's supplied practical standards. Use for marketing copy and headline reviews, UX critiques, assessment design, engineering tradeoffs and operational clarifications that need a clear recommendation, relevant evidence and a concrete next step. Route graphic and video judgments to the relevant specialist while preserving the caller's selected tone mode."
 ---
 
 # Dilshara Reasoning
@@ -25,7 +25,7 @@ For a physical-only session card, identify the mismatch between an online-soundi
 
 ## Produce useful review content
 
-For graphics and visual brand work, consult [the visual taste reference](references/visual-taste.md) and [STEM Link brand guidance](references/brand-guidance.md). Preserve brand recall while allowing the founder's confirmed sporty, premium and Gen Z creative range. Apply Physical AI's established palette exception only within that program's scope. Assess creative quality and identity compliance separately; do not equate educational purpose with a conventional education aesthetic. Inspect the actual artwork, preserve the brief's purpose, and avoid treating a selected reference as approval of every detail or factual claim it contains. Do not invent brand rules missing from the source material.
+For graphics and visual brand work, route to [graphic review](../dilshara-graphic-review/SKILL.md). That specialist owns the visual taste, brand guidance and logo assets. When the master already loaded it, continue with that review rather than running a second review.
 
 For headings, marketing wording and feature explanations, use [the confirmed copywriting standards](references/copywriting.md). Make the subject and actual function understandable in common speaking language. Replace cryptic slogans and unwarranted abstraction with a specific, accurate explanation. Distinguish visual approval from wording approval. Correct the requested copy without expanding a point edit into unrelated work.
 

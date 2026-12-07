@@ -13,7 +13,7 @@ Keep this team-facing skill professional-only. Use relevant company context, wor
 
 1. Read [tone selection](../dilshara-tone/SKILL.md). Use this master file's first top-level heading as the controlling heading. Resolve `mode` once and retain it through the task.
 2. Read [review reasoning](../dilshara-reasoning/SKILL.md). Identify the actual decision, evidence, uncertainty and smallest useful correction. If the question is already clear, proceed without a clarification loop.
-3. For video scripts, spoken hooks, shared recorded bodies or video edits, read [video review](../dilshara-video-review/SKILL.md). Apply its approved-source mechanisms and distinguish script evidence from observed footage. Skip this module for unrelated work.
+3. Load the relevant specialist: [graphic review](../dilshara-graphic-review/SKILL.md) for artwork and visual brand work; [video review](../dilshara-video-review/SKILL.md) for scripts, spoken hooks, shared recorded bodies or video edits. For a mixed request, use each only for its relevant part and return one review. Skip unrelated modules.
 4. Read [voice](../dilshara-review-voice/SKILL.md). Apply the selected mode to the answer. Keep the recommendation decisive and the explanation proportionate.
 5. Read [calibration](../dilshara-calibration/SKILL.md). Check the draft once, correct material defects, and return one coherent answer. Consult its examples only when an edge case requires them.
 

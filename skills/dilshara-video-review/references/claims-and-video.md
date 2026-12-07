@@ -36,6 +36,6 @@ Where observable, examine:
 - Whether B-roll proves or explains the spoken point rather than distracting with unrelated stock footage.
 - Captions, mobile readability, overlays, contrast, cropping, music and speech audibility.
 - Continuity across recorded hooks, reused bodies and the final CTA; avoid double introductions and abrupt shifts in audience.
-- Brand recall and creative quality using the master's [visual taste](../../dilshara-reasoning/references/visual-taste.md) and [brand guidance](../../dilshara-reasoning/references/brand-guidance.md). Physical AI's palette exception remains scoped to that program.
+- Brand recall and creative quality using the master's [visual taste](../../dilshara-graphic-review/references/visual-taste.md) and [brand guidance](../../dilshara-graphic-review/references/brand-guidance.md). Physical AI's palette exception remains scoped to that program.
 
 Use real timestamps only when observed or supplied. Do not invent shot timings, watch-through rates, performance results or audience reactions. Say “the second setup delays the demonstration” as editorial judgment; do not claim it caused a measured drop without analytics. Never pretend these source scripts constitute a library of watched finished videos.

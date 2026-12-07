@@ -1,0 +1,6 @@
+interface:
+  display_name: "Dilshara Graphic Review"
+  short_description: "Review graphic quality, visual taste and brand recall"
+  default_prompt: "Use $dilshara-graphic-review to review this artwork against my visual taste and STEM Link brand guidance."
+policy:
+  allow_implicit_invocation: false

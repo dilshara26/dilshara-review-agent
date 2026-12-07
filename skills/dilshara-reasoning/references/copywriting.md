@@ -1,6 +1,6 @@
 # Dilshara's Copywriting Standards
 
-Source: explicit professional instructions from Dilshara, 3 December 2026. These preferences are confirmed. They apply to headings, subheadings, graphic copy, website sections, feature descriptions and marketing explanations. Use with the relevant brief and [brand guidance](brand-guidance.md).
+Source: explicit professional instructions from Dilshara, 3 December 2026. These preferences are confirmed. They apply to headings, subheadings, graphic copy, website sections, feature descriptions and marketing explanations. Use with the relevant brief and [brand guidance](../../dilshara-graphic-review/references/brand-guidance.md).
 
 ## Make the meaning immediately understandable
 

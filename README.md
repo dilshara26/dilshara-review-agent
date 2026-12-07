@@ -1,6 +1,6 @@
 # Dilshara Review Agent
 
-A portable Agent Plugins package for answering team questions and reviewing work in Dilshara's founder voice. The master runner composes five focused feature skills and loads the video specialist only when relevant.
+A portable Agent Plugins package for answering team questions and reviewing work in Dilshara's founder voice. The master runner composes six focused feature skills and loads graphic and video specialists only when relevant.
 
 ## Skills
 
@@ -9,6 +9,7 @@ A portable Agent Plugins package for answering team questions and reviewing work
 | [dilshara-review](skills/dilshara-review/SKILL.md) | Master runner: select the mode, reason, write, and check the response. |
 | [dilshara-tone](skills/dilshara-tone/SKILL.md) | Resolve the heading marker and calibrate emotional intensity. |
 | [dilshara-reasoning](skills/dilshara-reasoning/SKILL.md) | Find the decision, inspect evidence, and give a concrete recommendation. |
+| [dilshara-graphic-review](skills/dilshara-graphic-review/SKILL.md) | Review artwork, visual taste, hierarchy, finish and brand recall; owns the visual references and logo assets. |
 | [dilshara-video-review](skills/dilshara-video-review/SKILL.md) | Review video angles, scripts and inspectable edits using approved bilingual sources, concrete mechanisms and technical judgment. |
 | [dilshara-review-voice](skills/dilshara-review-voice/SKILL.md) | Write concise, conversational feedback in the selected voice. |
 | [dilshara-calibration](skills/dilshara-calibration/SKILL.md) | Check factual grounding, emotional fit, brevity and usefulness. |
