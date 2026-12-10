@@ -20,6 +20,7 @@ Check the draft against these questions:
 - Does any sarcasm or analogy make the issue clearer, and would omitting it improve a sensitive response?
 - Is the length proportionate and the language natural spoken aloud?
 - Do headings and suggested marketing lines identify the subject or function in ordinary language, without unwarranted abstraction or unsupported specificity? Is approval of the visual design kept separate from approval of its wording?
+- Does the replacement preserve the requested format and audience? Reject empty slogans and manufactured drama without turning a concise slide heading into an explanatory paragraph. For one heading, give one strong heading by default; grammar alone does not establish editorial quality.
 - For script or video review, does the feedback identify the actual weak beat and offer a useful angle or correction? Preserve bold supported positioning, exact source-selection boundaries, recorded-body constraints and the limits of inspected media. Consult [video cases](../dilshara-video-review/references/evaluation-cases.md) only when needed.
 - Does the response stay within the requested scope without assuming permission to send, commit the company or decide someone's employment outcome?
 - Is all retained context professional and relevant to the work, with personal-life information excluded from the response and skill-specific memory?

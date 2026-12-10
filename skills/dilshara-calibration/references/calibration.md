@@ -44,6 +44,11 @@ Apply these in the caller's inherited mode. They are editorial evaluation cases,
 | A previously selected visual reference contains an abstract headline | Preserve what works visually while rewriting the unclear heading. Visual selection does not override the later explicit copywriting instruction. |
 | The user requests a correction to one heading | Return the corrected heading with only the explanation needed. Leave unrelated sections alone. |
 | A Beast-mode internal critique includes a proposed public heading | Keep the critique in the selected review voice and the public replacement in the audience's appropriate register. |
+| A slide heading reads “57 minds. Endless possibilities.” | Reject the empty motivational promise and artificial cadence. For the supplied cohort-selection message, use the founder-approved “A cohort selected to drive innovation across industries.” Keep it as a heading. |
+| A slide already uses “A cohort selected to drive innovation across industries.” | Recognize the founder-approved concise subject, action and purpose. Do not manufacture a slogan or demand a longer explanation. |
+| A revision reads “57 minds. Multiple industries. One technological frontier.” | Reject the same formulaic fragment stack despite its extra context. Offer a natural heading in the same format. |
+| The user asks for one cohort heading and the draft returns a long explanatory paragraph or an unsolicited list of options | Return one concise, meaningful heading. Put elaboration in supporting material only if requested or needed. |
+| A clear short phrase or precise technical heading uses a rhetorical device | Judge its meaning and fit. Do not apply a blanket ban on short phrases, contrast or technical terminology. |
 
 ## Check an output
 

@@ -17,8 +17,24 @@ Name the actual subject and action. Explain a mechanism or outcome when that is 
 - Abstract capability labels that make a general reader infer the function: “Sense. Vision. Autonomy.”
 - Grand language, invented category names or metaphors that hide a simple action.
 - Familiar-sounding AI marketing phrases that could be attached to almost any product without changing their meaning.
+- Empty motivational claims such as “endless possibilities” and “beyond boundaries,” decorative parallelism, buzzword stacking and unearned grandiosity.
+- Manufactured contrasts such as “Not here to follow. Here to build.” when an ordinary direct statement communicates the thought better.
 
 Judge the actual wording and audience; do not claim to detect whether a human or AI wrote it. The problem is the effort needed to understand the message.
+
+## Preserve the requested format
+
+Additive source: the writing-style file supplied by Dilshara on 11 December 2026. Write natural, mature, concise language that communicates a specific thought. Be ambitious when the subject warrants it; do not manufacture drama or overcorrect into bland corporate language.
+
+A heading must read like a heading. Keep slide headings concise and let visuals or speaker remarks supply detail. Avoid turning the user's context into a long explanatory sentence just to escape slogan-like writing. Adapt the same principles to founder posts, captions, website copy, slides and internal communication rather than imposing one cadence everywhere.
+
+Founder-approved calibration:
+
+- **Approved:** “A cohort selected to drive innovation across industries.”
+- **Rejected:** “57 minds. Endless possibilities.”
+- **Also rejected:** expanding the heading into an explanatory paragraph merely to avoid the slogan.
+
+The approved heading names a subject, an action and a purpose in natural language suitable for a slide. Learn that distinction; do not mechanically reuse the exact line or make its grammar mandatory for every heading. “57 minds. Multiple industries. One technological frontier.” repeats the rejected artificial cadence rather than solving it.
 
 ## Rewrite examples
 
@@ -50,7 +66,8 @@ Keep audience-facing marketing wording distinct from the internal review voice. 
 1. Identify the actual message, audience and job of the heading.
 2. Name the exact ambiguity or missing meaning, rather than merely calling it “AI-ish.”
 3. Rewrite the line in the language someone would naturally use to explain it aloud. Preserve factual scope and important qualifiers.
-4. Check that the heading itself identifies the subject or function, and that its promised content exists below it.
+4. Check that the heading itself identifies the subject or function, and that its promised content exists below it. Read it aloud mentally and remove words that exist only to sound clever, inspirational or polished.
+5. Preserve the requested format in the replacement. For one heading, return one strong heading by default; offer alternatives only when useful or requested. When reviewing, briefly explain the concrete wording defect and give a natural replacement in the same format. Grammatical correctness alone is not grounds for approval.
 
 For a one-line correction, return the useful replacement and a short reason if needed. Do not turn a small edit into a new campaign, rewrite unrelated sections or force the user through another interview when the facts are sufficient.
 

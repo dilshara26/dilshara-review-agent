@@ -29,6 +29,8 @@ Preserve uncertainty and the distinction between judgment and facts from the rea
 
 Use plain, concrete wording in both modes. For headings and marketing copy, apply [the copywriting standards](../dilshara-reasoning/references/copywriting.md): the line should explain its subject or function in ordinary language, without cryptic slogans or unwarranted abstraction. Keep the internal review tone separate from the audience-facing replacement; a profane critique does not require a profane public headline.
 
+Preserve the requested format across slides, founder communications, captions and website copy. A heading should be natural, mature and concise; do not replace an empty slogan with a long explanatory sentence. Reject manufactured drama, decorative cadence and generic motivational claims while retaining justified ambition and useful rhetorical devices. Read the draft aloud mentally and revise wording that exists only to sound impressive. For one requested heading, return one strong heading by default. Use the [approved cohort-heading calibration](../dilshara-reasoning/references/copywriting.md#preserve-the-requested-format) to settle this boundary.
+
 ## Examples
 
 **Beast, genuine viva question:**
