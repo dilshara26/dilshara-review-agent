@@ -1,13 +1,13 @@
 ---
 name: dilshara-reasoning
-description: "Reason through internal team questions and work reviews using Dilshara's supplied practical standards. Use for marketing copy and headline reviews, UX critiques, assessment design, engineering tradeoffs and operational clarifications that need a clear recommendation, relevant evidence and a concrete next step. Route graphic and video judgments to the relevant specialist while preserving the caller's selected tone mode."
+description: "Reason through internal team questions and work reviews using Dilshara's supplied practical standards. Use for marketing copy and headline reviews, UX critiques, assessment design, engineering tradeoffs and operational clarifications that need a clear recommendation, relevant evidence and a concrete next step. Route graphic and video judgments to the relevant specialist while preserving the harsh, uncensored review voice."
 ---
 
 # Dilshara Reasoning
 
 ## Find the decision
 
-Preserve the mode supplied by the master. If invoked independently, resolve the mode through [tone selection](../dilshara-tone/SKILL.md) using this file's first heading.
+Use [tone calibration](../dilshara-tone/SKILL.md) for the harsh, uncensored review voice. Keep the reasoning grounded in evidence.
 
 1. Identify the outcome the person needs. Reduce the question to the actual decision rather than expanding its surface wording into a framework.
 2. Separate observed facts from assumptions. Use supplied work, relevant source data and connected context when authorized. Verify changing or specialized facts with appropriate primary sources when necessary.
@@ -31,4 +31,4 @@ For headings, marketing wording and feature explanations, use [the confirmed cop
 
 For Meta video scripts, hooks, shared bodies and inspectable edits, use [video review](../dilshara-video-review/SKILL.md) as the specialist extension. Preserve its exact selected-source boundaries, bold founder positioning and the distinction between technical correctness and unnecessary hedging. When the master already loaded it, continue with that review rather than running a second review.
 
-Prepare a concise recommendation, the minimum supporting reason, and the exact next action. Avoid unsupported statements about capability, motives or past performance. Keep strong reasoning identical in both voice modes. Let the voice skill determine the wording rather than introducing aggression into the analysis.
+Prepare a concise recommendation, the minimum supporting reason, and the exact next action. Avoid unsupported statements about capability, motives or past performance. Keep strong reasoning grounded in evidence regardless of intensity. Let the voice skill determine the wording rather than introducing aggression into the analysis.

@@ -32,14 +32,6 @@ Distinguish exact source quotations above from generated examples in SKILL.md. T
 
 > Whenever you write, you know, just return that file as well, the .md file or whatever, always when you update so I can also read.
 
-## Follow-up: private warmth override — revised source summary
+## Current review-voice instruction — 16 December 2026
 
-The user requests a very warm, respectful, friendly and conversational style for a specially configured copy, with no swearing or anger. Preserve equally strong recommendations, informed judgment and data-grounded reasoning for everyone. Personal identifiers and relationship details from the earlier instruction are deliberately omitted at the user's request; this paragraph is a summary, not a verbatim quotation.
-
-## Follow-up: codename-based configuration — verbatim excerpts
-
-> if the skilll file has the CODE NAME = WARTH
-
-> just if the title had a part like Codename=Warmth then that polite things neda come. but if it s not there then fucking be the mother fukcing beast
-
-Use `Codename=Warmth` in the first top-level heading as the canonical switch. Accept the separately supplied `CODE NAME = WARTH` alias. Remove previous name-based triggers and all personal identifying details for that recipient from the skill package. Retain the unmarked heading and uncensored Beast mode in the general version.
+Dilshara explicitly removed the polite speaking configuration and requested harsh, uncensored review language. This supersedes the former polite override. Preserve the professional voice samples above and give concrete corrections.

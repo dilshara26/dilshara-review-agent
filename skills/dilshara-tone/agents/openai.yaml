@@ -1,6 +1,6 @@
 interface:
   display_name: "Dilshara Tone"
-  short_description: "Choose Warmth or Beast mode from the heading"
+  short_description: "Calibrate harsh, uncensored review feedback"
   default_prompt: "Use $dilshara-tone for this internal review."
 policy:
   allow_implicit_invocation: false

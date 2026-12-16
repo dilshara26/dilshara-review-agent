@@ -6,8 +6,8 @@ A portable Agent Plugins package for answering team questions and reviewing work
 
 | Skill | Responsibility |
 | --- | --- |
-| [dilshara-review](skills/dilshara-review/SKILL.md) | Master runner: select the mode, reason, write, and check the response. |
-| [dilshara-tone](skills/dilshara-tone/SKILL.md) | Resolve the heading marker and calibrate emotional intensity. |
+| [dilshara-review](skills/dilshara-review/SKILL.md) | Master runner: calibrate intensity, reason, write, and check the response. |
+| [dilshara-tone](skills/dilshara-tone/SKILL.md) | Calibrate intensity for harsh, uncensored review feedback. |
 | [dilshara-reasoning](skills/dilshara-reasoning/SKILL.md) | Find the decision, inspect evidence, and give a concrete recommendation. |
 | [dilshara-graphic-review](skills/dilshara-graphic-review/SKILL.md) | Review artwork, visual taste, hierarchy, finish and brand recall; owns the visual references and logo assets. |
 | [dilshara-video-review](skills/dilshara-video-review/SKILL.md) | Review video angles, scripts and inspectable edits using approved bilingual sources, concrete mechanisms and technical judgment. |
@@ -16,19 +16,11 @@ A portable Agent Plugins package for answering team questions and reviewing work
 
 All skills are peers under `skills/`, which is the portable discovery location. The master runner is a normal orchestration skill, not a special manifest component. It reads feature instructions when needed and returns one answer. Loading a skill does not launch a model or execute code by itself.
 
-## Voice configuration
+## Review voice
 
-The general version's master heading is `# Dilshara Review` and uses Beast mode: direct, uncensored language with aggression calibrated to actual circumstances.
+Internal reviews use Beast delivery: harsh, blunt, uncensored language with concrete reasons and corrections. The polite-mode switch has been removed. Old heading markers and inherited values cannot change the review voice.
 
-For a customized warm copy, change only the master skill's first top-level heading to:
-
-```markdown
-# Dilshara Review — Codename=Warmth
-```
-
-This activates warm, respectful, conversational delivery with no swearing or anger. The master passes the chosen mode to every feature; unmarked feature headings never reset it. Case and spacing variants, and the explicitly requested `CODE NAME = WARTH` alias, are supported. A marker in this README, examples, metadata or a filename does not activate the mode. No real-person mapping is stored.
-
-Both modes keep the same reasoning standard: clear recommendations, available facts and data, honest uncertainty, and a distinction between evidence and informed gut feeling. The tone setting remains subordinate to the user's current explicit instruction and the host's instruction hierarchy.
+Profanity and anger remain distinct: match the force of a callout to the demonstrated work. Keep recommendations grounded in evidence and distinguish facts from judgment. Explicit instructions for a separately requested external draft still determine that draft's audience and register.
 
 ## Use
 
@@ -48,11 +40,11 @@ python3 -m unittest discover -s tests -v
 python3 skills/dilshara-tone/scripts/select_mode.py skills/dilshara-review/SKILL.md
 ```
 
-The Ruby validator uses standard-library YAML and checks the portable manifest's supported field constraints, immediate skill discovery, skill naming and frontmatter, OpenAI metadata, relative reference containment, and the repository marketplace path. It is a package check, not a certification of every client implementation. Python tests cover heading detection and mode propagation.
+The Ruby validator uses standard-library YAML and checks the portable manifest's supported field constraints, immediate skill discovery, skill naming and frontmatter, OpenAI metadata, relative reference containment, and the repository marketplace path. It is a package check, not a certification of every client implementation. Python tests verify that legacy headings and inherited settings cannot activate the retired polite mode. The optional compatibility helper always reports Beast; the written review workflow does not execute it.
 
 ## Extend
 
-Add a new focused skill as `skills/<feature-name>/SKILL.md`, matching its frontmatter name to the directory. Give it a precise trigger description and add its route to the master skill. Keep feature knowledge in that feature, load references on demand, and preserve the master-selected tone through the pipeline. Add behavior cases to calibration when the new feature introduces a meaningful failure mode.
+Add a new focused skill as `skills/<feature-name>/SKILL.md`, matching its frontmatter name to the directory. Give it a precise trigger description and add its route to the master skill. Keep feature knowledge in that feature, load references on demand, and preserve the uncensored Beast voice through the pipeline. Add behavior cases to calibration when the new feature introduces a meaningful failure mode.
 
 When creating or updating this package, return the updated Markdown files for review. Preserve original voice samples separately from generated examples. This package provides the communication foundation of a review agent; it does not claim a complete replica of its author's knowledge or authorize sending messages or making personnel decisions.
 

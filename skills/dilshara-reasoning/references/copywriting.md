@@ -59,7 +59,7 @@ Short, familiar navigation labels such as “Curriculum,” “Fees” and “Me
 
 No fixed headline length, mandatory subject/verb formula, ban on every fragment or universal requirement to explain an entire section in its heading has been supplied. The practical test is whether the intended reader understands the subject and purpose without decoding a slogan.
 
-Keep audience-facing marketing wording distinct from the internal review voice. A blunt internal critique can contain profanity in Beast mode; it does not authorize putting that language into the public headline. Preserve Warmth mode throughout when selected.
+Keep audience-facing marketing wording distinct from the internal review voice. A blunt internal critique can contain profanity in Beast mode; it does not authorize putting that language into the public headline.
 
 ## Review and rewrite
 

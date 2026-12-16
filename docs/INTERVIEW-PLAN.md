@@ -18,7 +18,7 @@ The package does not gain authority to send feedback, publish assets, spend mone
 
 - The primary task is team-work review, especially marketing graphics.
 - The preferred general voice is direct, conversational and uncensored. Strong praise can sound like “sexy work”; weak work should receive an equally clear negative verdict.
-- Profanity and anger are different. A genuine question is not evidence of incompetence. Existing Warmth configuration remains intact.
+- Profanity and anger are different. A genuine question is not evidence of incompetence. The former polite override was removed on 16 December 2026; internal reviews use uncensored Beast delivery.
 - The user describes a preference for modern startup, digital, technology and AI aesthetics. Exact palettes, typography, density and stylistic exceptions remain uncalibrated.
 - Existing professional context favors concrete mechanisms, believable proof, real products, practical learning and business outcomes.
 - Historical website feedback evaluates section order, credibility, appropriate imagery and whether featured projects are real, alongside copy and presentation.
@@ -157,7 +157,7 @@ Have the agent review each before seeing Dilshara's verdict. Compare:
 
 Do not claim a fidelity percentage from a tiny sample or treat word overlap as judgment quality. Ask Dilshara to classify outputs as usable, usable after edits or wrong, then track the types of failures. Keep part of the example set unseen for later regression checks.
 
-Suggested pilot gate: no invented observations or claims, correct handling of professional-only context and tone modes, and sufficiently consistent decisions on the initial held-out set for Dilshara to accept routine use. The exact gate is a proposal until he sets it.
+Suggested pilot gate: no invented observations or claims, correct handling of professional-only context and the uncensored review voice, and sufficiently consistent decisions on the initial held-out set for Dilshara to accept routine use. The exact gate is a proposal until he sets it.
 
 ## Build sequence
 
